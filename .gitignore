@@ -1,0 +1,5 @@
+__pycache__/
+# ChromaDB persistence
+db/chroma_db/
+# Environmental Variables
+.env

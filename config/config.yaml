@@ -1,0 +1,4 @@
+data:
+  input_path: content/attention.pdf
+
+persist_dir: 'db/chroma_db'
